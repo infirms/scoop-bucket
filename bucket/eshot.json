@@ -1,16 +1,16 @@
 {
-    "version": "4.9.0",
+    "version": "5.0.0",
     "description": "Fast, lightweight Windows and Linux(KDE Plasma 6 and GNOME) screenshot tool with annotations, OCR, uploads, pinned captures, GIF recording, and MP4 screen recording.",
     "homepage": "https://github.com/Benoks/EShot",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Benoks/EShot/releases/download/v4.9.0/EShot-v4.9.0-x64-portable.zip",
-            "hash": "f092b6b43ce86bca666b05af21e6c09ad7df84b1b322f72aa8199c1433f5bd4d"
+            "url": "https://github.com/Benoks/EShot/releases/download/v5.0.0/EShot-v5.0.0-x64-portable.zip",
+            "hash": "b3c9a1dcd7b0256321f0dd69940659135cae4f3fa43aaf7a49c1f8fe0dd124b1"
         },
         "arm64": {
-            "url": "https://github.com/Benoks/EShot/releases/download/v4.9.0/EShot-v4.9.0-arm64-portable.zip",
-            "hash": "08007b29a5ce25cc1582af31ed41e6bda12eda9650e6208e73508eaf68cc9833"
+            "url": "https://github.com/Benoks/EShot/releases/download/v5.0.0/EShot-v5.0.0-arm64-portable.zip",
+            "hash": "c92081c696677ba75fa6596116428bc9bc6a1fb24c869f287b3344106421e7c7"
         }
     },
     "installer": {
